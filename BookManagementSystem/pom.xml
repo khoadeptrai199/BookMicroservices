@@ -11,6 +11,7 @@
     <modules>
         <module>identity-service</module>
         <module>api-gateway</module>
+        <module>profile-service</module>
     </modules>
 
     <properties>
