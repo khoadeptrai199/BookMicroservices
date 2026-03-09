@@ -10,8 +10,8 @@
     <packaging>pom</packaging>
     <modules>
         <module>identity-service</module>
-        <module>api-gateway</module>
         <module>profile-service</module>
+        <module>api-gateway</module>
     </modules>
 
     <properties>

@@ -25,8 +25,15 @@ public class UserProfile {
     @Property("userId")
     String userId;
 
-    String firstName;
-    String lastName;
-    LocalDate dob;
-    String city;
+    @Property("first_name")
+    private String firstName;
+
+    @Property("last_name")
+    private String lastName;
+
+    @Property("dob")
+    private String dob;
+
+    @Property("city")
+    private String city;
 }
