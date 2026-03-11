@@ -32,7 +32,7 @@ public class UserProfile {
     private String lastName;
 
     @Property("dob")
-    private String dob;
+    private LocalDate dob;  // Changed from String to LocalDate
 
     @Property("city")
     private String city;
